@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure SaaS Gateway</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      padding: 2rem;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      cursor: pointer;
+    }
+
+    pre {
+      background: #eee;
+      padding: 10px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Secure SaaS Gateway</h1>
+
+  <div id="logged-out-view">
+    <p>Please log in to continue.</p>
+    <button id="btn-login">Log In</button>
+  </div>
+
+  <div id="logged-in-view" class="hidden">
+    <h2>Welcome!</h2>
+    <button id="btn-logout">Log Out</button>
+    <button id="btn-call-api">Call Protected Backend API</button>
+    <button id="btn-call-admin">Call Admin-Only API</button>
+
+    <h3>Your Access Token (Do NOT share this):</h3>
+    <pre id="token-display">Fetching...</pre>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+
+</html>
